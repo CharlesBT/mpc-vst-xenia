@@ -15,6 +15,7 @@
 
 ### Fixes
 
+- Clear played pad state on same-channel All Sound Off and All Notes Off while retaining intercepted note-offs. Reject catalogue packages whose staged manifest differs from the release manifest. [Regression checks](docs/tests/2026-12-06-preset-and-release-checks.md)
 - Keep valid startup audio in the ring before the engine signals readiness. Install the XT panel callbacks before starting the microcontroller and synchronize its shutdown with the DSP. [Cold-start checks](docs/tests/2026-12-05-four-instance-endurance.md#cold-start-follow-up)
 - Clear a pending MIDI Bank Select when restoring project state. The VST UID and the indices of the 391 existing parameters are preserved. [Preset compatibility checks](docs/tests/2026-12-04-preset-compatibility.md)
 
